@@ -1,0 +1,38 @@
+{
+  "name": "autodoc-cn",
+  "version": "1.0.0",
+  "description": "AI-powered code documentation generator with native Chinese output - 让 AI 帮你写代码文档",
+  "main": "dist/index.js",
+  "bin": {
+    "autodoc": "./dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/cli.js",
+    "dev": "tsx src/cli.ts"
+  },
+  "keywords": [
+    "documentation",
+    "code-docs",
+    "chinese",
+    "cursor",
+    "claude-code",
+    "ai-agent",
+    "code-generator",
+    "autodoc"
+  ],
+  "author": "autodoc-cn",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/autodoc-cn/autodoc-cn"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "tsx": "^4.0.0",
+    "typescript": "^5.0.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
